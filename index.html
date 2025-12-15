@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>HAYAT NURA</h1>
+        <p class="subtitle">Software Engineering Student</p>
+    </header>
+
+    <section class="body-text">
+        <p>
+            Welcome to my personal page. I am passionate about technology, 
+            web development, and learning new skills every day. 
+            Feel free to contact me using the form below.
+        </p>
+    </section>
+
+    <div class="image">
+        <img src="/assets/ft.png" alt="profile image">
+    </div>
+
+    <section>
+        <form class="form" onsubmit="showAlert(event)">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Hayat">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Your email">
+
+            <label for="comment">Comment</label>
+            <textarea id="comment" placeholder="Write your message..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</div>
+
+<script>
+    function showAlert(event) {
+        event.preventDefault();
+        alert("Form submitted successfully!");
+    }
+</script>
+
+</body>
+</html>
